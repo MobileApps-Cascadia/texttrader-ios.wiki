@@ -1,4 +1,4 @@
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki)
 * [Development Timeline](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Development-Timeline)
-  * [Understand](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Understand)
+  * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Flow-Diagram)
   * [Concerns](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Concerns)
