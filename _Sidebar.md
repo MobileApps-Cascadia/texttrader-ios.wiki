@@ -1,5 +1,5 @@
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki)
 * [Development Timeline](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Development-Timeline)
   * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Flow-Diagram)
-  * [Prototype Development] (https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
+  * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
   * [Concerns](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Concerns)
