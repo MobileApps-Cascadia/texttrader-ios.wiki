@@ -1,0 +1,1 @@
+![Text Trader Flow Diagram](https://user-images.githubusercontent.com/43836990/83056092-a7e25800-a009-11ea-8a4d-f567929e5ae7.png)
