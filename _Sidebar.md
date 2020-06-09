@@ -5,3 +5,4 @@
   * [Color Palette](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Color-Palette)
   * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
   * [Future Concerns](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Future-Concerns)
+* [Features](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Features)
