@@ -4,4 +4,4 @@
   * [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Logo-Prototyping)
   * [Color Palette](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Color-Palette)
   * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
-  * [Concerns](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Concerns)
+  * [Concerns](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Future-Concerns)
