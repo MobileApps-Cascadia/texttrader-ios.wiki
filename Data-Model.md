@@ -1,4 +1,4 @@
-Table Name: user
+### Table Name: user
 
 | Parameter  | Type | Constraints |
 | ------------- | ------------- | ------------- |
