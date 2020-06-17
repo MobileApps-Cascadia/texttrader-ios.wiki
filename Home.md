@@ -1,4 +1,4 @@
-<img width="222" alt="logo" src="https://user-images.githubusercontent.com/43836990/84960922-dc50ad80-b0b7-11ea-93c2-0f61303af84f.png">
+![unnamed](https://user-images.githubusercontent.com/43836990/84961228-9c3dfa80-b0b8-11ea-9577-270d4ce9e080.png)
 
 # Project Overview
 
