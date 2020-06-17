@@ -1,3 +1,4 @@
+<img width="222" alt="logo" src="https://user-images.githubusercontent.com/43836990/84960922-dc50ad80-b0b7-11ea-93c2-0f61303af84f.png">
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki)
 * [Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Development)
   * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Flow-Diagram)
