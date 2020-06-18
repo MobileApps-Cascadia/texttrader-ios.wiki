@@ -1,4 +1,5 @@
-<img width="222" alt="logo" src="https://user-images.githubusercontent.com/43836990/84960922-dc50ad80-b0b7-11ea-93c2-0f61303af84f.png">
+<img width="1698" alt="Screen Shot 2020-06-17 at 7 46 05 PM" src="https://user-images.githubusercontent.com/25089966/84972213-4296f980-b0d3-11ea-9974-8fb32fa528e1.png">
+
 
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki)
 * [Personas](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Personas)
