@@ -1,4 +1,5 @@
-![unnamed](https://user-images.githubusercontent.com/43836990/84961228-9c3dfa80-b0b8-11ea-9577-270d4ce9e080.png)
+<img width="200" alt="Screen Shot 2020-06-17 at 7 46 05 PM" src="https://user-images.githubusercontent.com/25089966/84972213-4296f980-b0d3-11ea-9974-8fb32fa528e1.png">
+
 
 # Project Overview
 
