@@ -1,4 +1,4 @@
-<img width="150" alt="Screen Shot 2020-06-17 at 7 46 05 PM" src="https://user-images.githubusercontent.com/25089966/84972213-4296f980-b0d3-11ea-9974-8fb32fa528e1.png">
+<img width="10" alt="Screen Shot 2020-06-17 at 7 46 05 PM" src="https://user-images.githubusercontent.com/25089966/84972213-4296f980-b0d3-11ea-9974-8fb32fa528e1.png">
 
 
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki)
