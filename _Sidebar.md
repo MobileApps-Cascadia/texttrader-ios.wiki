@@ -6,7 +6,7 @@
 * [User Stories](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/User-Stories)
 * [Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Development)
   * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Flow-Diagram)
-  * [Navigation Flow](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Navigation-Flow)
+  * [Navigation Flow and demo](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Navigation-Flow)
   * [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Logo-Prototyping)
   * [Color Palette & Inspiration](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Color-Palette)
   * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
