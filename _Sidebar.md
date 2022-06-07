@@ -5,6 +5,7 @@
 * [Personas](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Personas)
 * [User Stories](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/User-Stories)
 * [Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Development)
+  * [Screenshots](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Screenshots)
   * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Flow-Diagram)
   * [Navigation Flow and demo](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Navigation-Flow-and-Demo)
   * [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Logo-Prototyping)
