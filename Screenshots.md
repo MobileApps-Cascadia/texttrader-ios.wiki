@@ -1,9 +1,9 @@
 Landing Page
 
 <img width="209" alt="Screen Shot 2022-05-26 at 11 34 48 AM" src="https://user-images.githubusercontent.com/45024401/172269085-397d205a-fda2-4925-bfc7-06aa6a64742d.png">
-
-</br>
 Login Page
+</br>
+
 
 <img width="209" alt="Login" src="https://user-images.githubusercontent.com/45024401/172269157-fde2b7df-5665-4e7e-8193-9e9b2003419b.png">
 
