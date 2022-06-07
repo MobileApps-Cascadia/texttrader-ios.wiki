@@ -50,7 +50,8 @@ Find a Book Page
 
 Book's Detail Page
 
-![BookDetail](https://user-images.githubusercontent.com/45024401/172269581-110a552f-528b-4295-ad3c-a8b5cbe74335.jpg)
+<img width= "309" alt="BookDetail"  src= "https://user-images.githubusercontent.com/45024401/172269991-8f17e751-3f82-4fdb-b37f-310a29691400.jpg">
+
 
 
 Messenger Page
