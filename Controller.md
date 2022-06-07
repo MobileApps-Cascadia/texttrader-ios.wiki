@@ -1,7 +1,7 @@
 # Controller
 The controller for this app sits between the frontend and the backend.  Its purpose is to provide functions that make an HTTP request to the backend API.  It receives response data, formats it into proper models, and sends those models to the frontend.  
 
-![FLow Image](./misc/controller-flow.png)
+![FLow Image](https://github.com/MobileApps-Cascadia/texttrader-ios/misc/controller-flow.png)
 ## Current State  
 Currently, the controller has a basic setup that can make a call to a dummy API and convert the return data into a "Book" object which is then returned.  
 The controller has placeholder functions for additional functionality, including full CRUD operation:  
